@@ -3,7 +3,7 @@
 ## Operate HSR
 Operate a robot by subscribing and publishing several ROS topics.  
 For details please see the following wiki.  
-https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/RosTopics
+https://github.com/RoboCupatHomeSim/common-unity/wiki/RosTopics
 
 
 ## Messages from/to the moderator
