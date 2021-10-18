@@ -148,12 +148,12 @@ bool is_target_object_in_right_hand
 |:-:| ---------- | ------------|
 | 1 | head | Position and orientation of Avatar's head |
 | 2 | body | Position and orientation of Avatar's chest (EthanSpine2) |
-| 2 | left_hand | Position and orientation of Avatar's left hand |
-| 3 | right_hand | Position and orientation of Avatar's right hand |
-| 3 | object_in_left_hand | Label of the object in the left hand |
-| 3 | object_in_right_hand | Label of the obkect in the right hand |
-| 3 | is_target_object_in_left_hand | Whether the object in left hand is the target object |
-| 3 | is_target_object_in_right_hand | Whether the object in right hand is the target object |
+| 3 | left_hand | Position and orientation of Avatar's left hand |
+| 4 | right_hand | Position and orientation of Avatar's right hand |
+| 5 | object_in_left_hand | Label of the object in the left hand |
+| 6 | object_in_right_hand | Label of the obkect in the right hand |
+| 7 | is_target_object_in_left_hand | Whether the object in left hand is the target object |
+| 8 | is_target_object_in_right_hand | Whether the object in right hand is the target object |
 
 ## Object status
 The robot can receive the current status of the objects by sending "Get_object_status" message to the moderator.
