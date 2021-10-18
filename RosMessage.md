@@ -29,7 +29,7 @@ For details of event messages please see the following table.
 | 1 | Send Are_you_ready? | Moderator ⇒ | Are_you_ready? | (blank) |
 | 2 | Send I_am_ready | Robot ⇒ | I_am_ready | (blank) |
 | 3 | Request of guidance message | Moderator ⇒ | Guidance_request | (blank) |
-| 4 | End of session | Robot ⇒ | Task_finished | (blank) |
+| 4 | End of session | Moderator ⇒ | Task_finished | (blank) |
 | 5 | Go to next session | Moderator ⇒ | Go_to_next_session | (blank) |
 | 6 | Send Give_up | Robot ⇒ | Give_up | (blank) |
 | 7 | Give up | Moderator ⇒ | Task_failed  | Give_up |
