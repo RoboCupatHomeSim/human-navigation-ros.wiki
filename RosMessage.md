@@ -151,7 +151,7 @@ bool is_target_object_in_right_hand
 | 3 | left_hand | Position and orientation of Avatar's left hand |
 | 4 | right_hand | Position and orientation of Avatar's right hand |
 | 5 | object_in_left_hand | Label of the object in the left hand |
-| 6 | object_in_right_hand | Label of the obkect in the right hand |
+| 6 | object_in_right_hand | Label of the object in the right hand |
 | 7 | is_target_object_in_left_hand | Whether the object in left hand is the target object |
 | 8 | is_target_object_in_right_hand | Whether the object in right hand is the target object |
 
