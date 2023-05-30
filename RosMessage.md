@@ -125,8 +125,8 @@ string target_language
 |:-:| ---------------------------------- | ------------|
 | 1 | message | Instruction statement by natural language |
 | 2 | display_type | Target message boards to show the instruction statement for the test subject <br> **"All"** : instruction is shown above the robot and in the HMD of the test subject <br> **"RobotOnly"** : instruction is shown only above the robot <br> **"AvatarOnly"** : instruction is shown only in the HMD <br> **"None"** : instructions are provided to the test subject only verbally|
-| 3 | source_language | **Blank("")**.  <br> Set the ISO-639-1 language code (e.g. "en") if you want to translate, or Blank if you do not.  <br> PC setup and Internet connection are required for translation. |
-| 4 | target_language | **Blank("")**.  <br> Set the ISO-639-1 language code (e.g. "ja") if you want to translate, or Blank if you do not.  <br> PC setup and Internet connection are required for translation.  |
+| 3 | source_language | **Blank("")**.  <br> Set the ISO-639-1 language code (e.g. "en") if you want to translate, or the blank if you do not.  <br> PC setup and Internet connection are required for translation. |
+| 4 | target_language | **Blank("")**.  <br> Set the ISO-639-1 language code (e.g. "ja") if you want to translate, or the blank if you do not.  <br> PC setup and Internet connection are required for translation.  |
 
 ## Avatar status
 
